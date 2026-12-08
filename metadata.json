@@ -1,0 +1,6 @@
+{
+  "name": "AeroWing Studio",
+  "description": "Parametric 3D commercial aircraft wing box CAD modeler and internal structural geometry engine centered on the Boeing 737-800.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
